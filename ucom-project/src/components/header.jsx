@@ -22,8 +22,14 @@ function Header() {
                         </div>
                         <div className="phoneCall">
                             <p className="phoneNumber">Մուտք
-                            <i class="fa-solid fa-chevron-down"></i>
+                                <i class="fa-solid fa-chevron-down"></i>
                             </p>
+                        </div>
+                        <div className="phoneCall">
+                            <i class="fa-solid fa-globe"></i>
+                            <p className="phoneNumber">Հայ
+                            </p>
+                            <i class="fa-solid fa-chevron-down"></i>
                         </div>
                     </div>
                 </div>
