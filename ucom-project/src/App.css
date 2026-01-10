@@ -23,3 +23,8 @@
 .anh {
   border-bottom: 2px solid rgb(21, 193, 21);
 }
+
+.phoneCall{
+  display: flex;
+  gap: 20px;
+}
