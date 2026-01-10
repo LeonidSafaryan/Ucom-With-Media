@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.partI {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  height: 75px;
+  border-bottom: 1px solid grey;
+}
+
+.firstPart {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: 50px;
+  flex-direction: row;
+}
+
+.anh {
+  border-bottom: 2px solid rgb(21, 193, 21);
+}
