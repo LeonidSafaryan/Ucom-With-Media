@@ -33,7 +33,14 @@ function Header() {
                         </div>
                     </div>
                 </div>
-                <div className="partII"></div>
+                <div className="partII">
+                    <div className="part1">
+                        <img src="https://www.ucom.am/images/main_logo.svg" alt="ucom logo" className="uLogo"/>
+                    </div>
+                    <div className="part2">
+
+                    </div>
+                </div>
             </header>
         </div>
     )

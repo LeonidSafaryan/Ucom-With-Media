@@ -45,3 +45,23 @@
 .fa-globe {
   color: gray;
 }
+
+.partII {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  height: 75px;
+}
+
+.part1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 50px;
+}
+
+.uLogo {
+  height: 47px;
+  width: 96px;
+}
