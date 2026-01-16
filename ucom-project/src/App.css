@@ -24,14 +24,24 @@
   border-bottom: 2px solid rgb(21, 193, 21);
 }
 
-.phoneCall{
+.phoneCall {
   display: flex;
   gap: 10px;
 }
 
-.fa-question{
+.fa-question {
   color: gray;
   border: 2px solid gray;
   padding: 2px;
   border-radius: 20px;
+}
+
+.secondPart {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+}
+
+.fa-globe {
+  color: gray;
 }
