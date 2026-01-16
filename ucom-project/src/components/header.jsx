@@ -52,6 +52,9 @@ function Header() {
                     </div>
                     <div className="part2">
                         <i class="fa-solid fa-magnifying-glass"></i>
+                        <p><i class="fa-solid fa-cart-shopping"></i>
+                        Առցանց խանութ
+                        </p>
                     </div>
                 </div>
             </header>
