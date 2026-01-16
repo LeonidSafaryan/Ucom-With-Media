@@ -55,6 +55,9 @@ function Header() {
                         <p><i class="fa-solid fa-cart-shopping"></i>
                         Առցանց խանութ
                         </p>
+                        <button className="btn1"><i class="fa-solid fa-wallet"></i>
+                            Վճարել
+                        </button>
                     </div>
                 </div>
             </header>
