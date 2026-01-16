@@ -51,7 +51,7 @@ function Header() {
                         </p>
                     </div>
                     <div className="part2">
-
+                        <i class="fa-solid fa-magnifying-glass"></i>
                     </div>
                 </div>
             </header>
