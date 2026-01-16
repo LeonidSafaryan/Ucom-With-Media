@@ -59,9 +59,28 @@
   align-items: center;
   justify-content: center;
   margin-left: 50px;
+  gap: 20px;
 }
 
 .uLogo {
   height: 47px;
   width: 96px;
+}
+.fa-chevron-down {
+  color: gray;
+}
+.sticker {
+  color: black;
+  padding: 2px 4px;
+  font-size: 1rem;
+  line-height: 1em;
+  border-radius: 4px;
+  font-weight: 600;
+  background: #7ce00b;
+  margin-left: 2px;
+  height: 16px;
+}
+
+.p1 {
+  color: gray;
 }

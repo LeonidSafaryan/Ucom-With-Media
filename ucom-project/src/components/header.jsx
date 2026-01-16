@@ -36,6 +36,19 @@ function Header() {
                 <div className="partII">
                     <div className="part1">
                         <img src="https://www.ucom.am/images/main_logo.svg" alt="ucom logo" className="uLogo"/>
+                        <p className="p1">Տան համար
+                            <i class="fa-solid fa-chevron-down"></i>                            
+                        </p>
+                        <p className="p1">Շարժական կապ
+                            <i class="fa-solid fa-chevron-down"></i>                            
+                        </p>
+                        <p className="p1">Ռոումինգ</p>
+                        <p className="p1">5G ցանց
+                            <span class="sticker">Նոր</span>
+                        </p>
+                        <p className="p1">Uplay
+                            <span class="sticker">Նոր</span>
+                        </p>
                     </div>
                     <div className="part2">
 
