@@ -33,14 +33,17 @@ function User() {
                 <div className="change">
                     <h3 className="h3">Բջջային համարի տեղափոխում</h3>
                     <p className="i">Ուզում եք միանալ Ucom-ին,բայց չե՞ք ցանկանում փոխել այլ օպերատորի Ձեր հեռախոսահամարը։Պարզապես լրացրեք անհրաժեշտ տվյալները ստորև,միացեք Ucom-ին։</p>
-                    <div className="icon">
+                    <div className="icon-1">
                         <i class="fa-regular fa-address-book"></i>
                         <h4 className="h4">Տեղափողվող համարների քանակը անսահմանափակ է</h4>
                     </div>
-                    <div className="icon">
+                    <div className="icon-1">
                         <i class="fa-solid fa-sim-card"></i>
                         <h4 className="h4">Համարը Ucom-ի ցանց տեղափոխելն անվճար է</h4>
                     </div>
+                    <button className="btn-1">Միանալ</button>
+                    <i class="fa-solid fa-circle-info"></i>
+                    <h4 className="h-4">Ավելին</h4>
                 </div>
             </div>
         </>

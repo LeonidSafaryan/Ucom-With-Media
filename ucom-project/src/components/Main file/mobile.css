@@ -1,0 +1,12 @@
+.d1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.img{
+    width: 550px;
+    height: 350px;
+    border-radius: 15px
+}
