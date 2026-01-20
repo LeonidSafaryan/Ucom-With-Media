@@ -15,7 +15,7 @@ function User() {
                         <div className="mek">
                             2
                         </div>
-                        <h2 className="h2">1 աշխատանքային օրվա 
+                        <h2 className="h2">1 աշխատանքային օրվա
                             ընթացքում Ձեր
                             հեռախոսահամարը
                             կտեղափոխվի Ucom ցանց
@@ -33,6 +33,14 @@ function User() {
                 <div className="change">
                     <h3 className="h3">Բջջային համարի տեղափոխում</h3>
                     <p className="i">Ուզում եք միանալ Ucom-ին,բայց չե՞ք ցանկանում փոխել այլ օպերատորի Ձեր հեռախոսահամարը։Պարզապես լրացրեք անհրաժեշտ տվյալները ստորև,միացեք Ucom-ին։</p>
+                    <div className="icon">
+                        <i class="fa-regular fa-address-book"></i>
+                        <h4 className="h4">Տեղափողվող համարների քանակը անսահմանափակ է</h4>
+                    </div>
+                    <div className="icon">
+                        <i class="fa-solid fa-sim-card"></i>
+                        <h4 className="h4">Համարը Ucom-ի ցանց տեղափոխելն անվճար է</h4>
+                    </div>
                 </div>
             </div>
         </>
