@@ -3,14 +3,16 @@ import ProductSlider from './Main file/secondSlider.jsx';
 import Offers from './Main file/offers.jsx';
 import User from './Main file/user.jsx';
 import Mobile from "./Main file/mobile.jsx";
+import PayOnline from './Main file/payOnline.jsx'; 
 function Main() {
     return (
         <>
-            <FirstSlider/>
-            <ProductSlider/>
-            <Offers/>
-            <User/>
-            <Mobile/>
+            <FirstSlider />
+            <ProductSlider />
+            <Offers />
+            <User />
+            <Mobile />
+            <PayOnline />
         </>
     )
 }
