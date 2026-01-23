@@ -17,8 +17,8 @@ function PayOnline() {
                         <input type="text" placeholder="xx xxx xxx" className="input" />
                         <button className="btnPay"><i class="fa-solid fa-wallet"></i>
                             Վճարել</button>
-                    </div>
                     <img class="payment_methods" src="https://www.ucom.am/images/payment_methods.svg" width="253" height="40"></img>
+                    </div>
                 </div>
                 <div className="dII">
                     <div className="anun">
