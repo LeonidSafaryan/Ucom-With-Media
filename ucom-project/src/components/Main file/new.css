@@ -4,3 +4,15 @@
     display: flex;
     justify-content: space-between;
 }
+.divs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+    margin-left: 50px;
+    margin-bottom: 50px;
+}
+.newDiv img{
+    border-radius: 8px;
+}
