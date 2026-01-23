@@ -1,0 +1,27 @@
+.d1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.img{
+    width: 550px;
+    height: 350px;
+    border-radius: 15px
+}
+.dText{
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    align-items: center;
+    margin-left: 30px;
+}
+.btn-2{
+    width: 150px;
+    height: 60px;
+    background-color: rgb(11, 217, 18);
+    border-radius: 10px;
+    font-size: 20px;
+    margin-left: 25px;
+}

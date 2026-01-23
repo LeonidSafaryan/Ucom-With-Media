@@ -1,0 +1,86 @@
+.main{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dI{
+    background: url("https://www.ucom.am/images/pay_section_bg.png");
+    background-repeat: no-repeat;
+    background-size: auto 116px;
+    background-position: right bottom;
+    width: 650px;
+    height: 350px;
+}
+.hash{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.her{
+    margin-top: 10px;
+    display: inline-block;
+    border-bottom: 2px solid rgb(11, 217, 18);
+}
+.id{
+    margin-top: 10px;
+    display: inline-block;
+    margin-left: 20px;
+    border-bottom:2px solid gray;
+}
+.inputBox{
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px; 
+}
+.defaultPh{
+    width: 50px;
+    height: 25px;
+    background-color: gray;
+    border-radius: 5px;
+    padding: 25px;
+    font-size: 20px;   
+    border-bottom-left-radius:10px;
+    border-top-left-radius: 10px;
+}
+.btnPay{
+    width: 150px;
+    height: 75px;
+    border: 1px solid rgb(11, 217, 18);
+    border-radius: 10px;
+    font-size: 20px;
+    margin-left: 15px;
+}
+.input{
+    width: 250px;
+    height: 75px;
+    border: 1px solid gray;
+    font-size: 20px;
+    padding-left: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.payment_methods {
+    margin-top: 100px;
+    width: auto;
+    height: 40px;
+    align-self: flex-start;
+}
+.dII{
+    display: flex;
+    flex-direction: column;
+    margin-top: 155px;
+    align-items: space-between;
+    gap: 30px;
+    width: 500px;
+    height: 500px;
+    margin-left: 15px;
+}
+.gray{
+    color: gray;
+}
+.r{
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+}

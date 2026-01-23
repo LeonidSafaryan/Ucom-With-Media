@@ -1,0 +1,19 @@
+.product-slider {
+  height: 434px;
+  margin-left: 20px;
+  margin-top: 75px;
+}
+.slide-card {
+  background: #ffffff;
+  border-radius: 50px;
+  width: 323px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.slide-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50px;
+}
