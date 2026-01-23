@@ -4,6 +4,7 @@ import Offers from './Main file/offers.jsx';
 import User from './Main file/user.jsx';
 import Mobile from "./Main file/mobile.jsx";
 import PayOnline from './Main file/payOnline.jsx'; 
+import BaniHamar from './Main file/baniHamar.jsx';
 function Main() {
     return (
         <>
@@ -13,6 +14,7 @@ function Main() {
             <User />
             <Mobile />
             <PayOnline />
+            <BaniHamar />
         </>
     )
 }

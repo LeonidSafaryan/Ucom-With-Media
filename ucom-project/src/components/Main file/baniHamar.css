@@ -1,0 +1,16 @@
+.diI {
+    width: 700px;
+    height: 300px;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    border: 1px solid gray;
+}
+.anun{
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: flex;
+}
