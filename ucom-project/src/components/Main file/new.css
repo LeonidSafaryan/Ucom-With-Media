@@ -1,0 +1,6 @@
+.newText{
+    margin-top: 50px;
+    margin-left: 50px;
+    display: flex;
+    justify-content: space-between;
+}

@@ -1,0 +1,19 @@
+import "./new.css"
+function New() {
+    return (
+        <>
+            <div className="newSection">
+                <div className="newText">
+                    <h1>Նորություններ Ucom-ից</h1>
+                    <p>Տեսնել բոլորը <i class="fa-solid fa-chevron-right"></i></p>
+                </div>
+                {/* <div className="newDiv">
+                    <img src="https://www.ucom.am/storage/files/zovuni-unity-900x600.jpg-880x_-quality(75)-webp(80)-o(jpg).webp?token=22dabbb8a9282dc4f0c2cd0b2576c640" width="400"/>
+                    <p></p>
+                </div> */}
+            </div>
+        </>
+    )
+}
+
+export default New
