@@ -60,3 +60,9 @@
     border-bottom-right-radius: 10px;
     border-top-right-radius: 10px;
 }
+.payment_methods {
+    margin-top: 100px;
+    width: auto;
+    height: 40px;
+    align-self: flex-start;
+}
