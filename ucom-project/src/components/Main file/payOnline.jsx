@@ -10,6 +10,14 @@ function PayOnline() {
                     </div>
                     <p className="her">Հեռախոսահամար</p>
                     <p className="id">ID</p>
+                    <div className="inputBox">
+                        <div className="defaultPh">
+                            +374
+                        </div>
+                        <input type="text" placeholder="xx xxx xxx" className="input" />
+                        <button className="btnPay"><i class="fa-solid fa-wallet"></i>
+                            Վճարել</button>
+                    </div>
                 </div>
             </div>
         </>
