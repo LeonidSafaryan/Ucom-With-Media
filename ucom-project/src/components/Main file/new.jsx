@@ -18,6 +18,11 @@ function New() {
                         <p className="gray">Հունվար 13,2026</p>
                         <h5>Ucom-ը ներդնում է Hecttor AI-ը՝ բարձրացնելու<br/>    զանգերի կենտրոնի հաղորդակցության որակը</h5>
                     </div> 
+                    <div className="newDiv">
+                        <img src="https://www.ucom.am/storage/files/tigran-mets-900x600.jpg-880x_-quality(75)-webp(80)-o(jpg).webp?token=ecf173a1d002a0b4118d575d6ad4011c" width="400" />
+                        <p className="gray">Դեկտեմբեր 26,2025</p>
+                        <h5>Վերաբացվեց Ucom-ի վաճառքի և սպասարկման <br /> կենտրոնը Տիգրան Մեծի պողոտայում</h5>
+                    </div> 
                 </div>
             </div>
         </>
