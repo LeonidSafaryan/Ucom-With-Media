@@ -20,14 +20,14 @@ function FirstSlider() {
     <Swiper
       modules={[Navigation, Pagination, Autoplay]}
       loop={true}
-      className="mySwiper"
+      className="w-[95%] h-[500px] mt-5 rounded-[50px]"
       navigation
       pagination={{ clickable: true }}
       autoplay={{ delay: 3000 }}
     >
       {images.map((img, index) => (
         <SwiperSlide key={index}>
-          <img src={img} alt={`Slide-${index + 1}`} />
+          <img className='w-full h-full object-cover' src={img} alt={`Slide-${index + 1}`} />
         </SwiperSlide>
       ))}
     </Swiper>

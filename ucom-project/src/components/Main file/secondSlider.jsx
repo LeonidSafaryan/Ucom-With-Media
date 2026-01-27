@@ -2,7 +2,6 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
-import './slider.css'
 const products = [
     "https://www.ucom.am/storage/files/honorx7d-arm.png-650x_-quality(75)-webp(80)-o(png).webp?token=c0fa9d36ff4cddff30fddb48ec6559e1",
     "https://www.ucom.am/storage/files/apple-watch-eshop-mobile-arm.jpg-650x_-quality(75)-webp(80)-o(jpg).webp?token=78d89c0a8131c257c8ad48f33f623538",
@@ -13,7 +12,7 @@ const products = [
 
 export default function ProductSlider() {
   return (
-    <div className="product-slider">
+    <div className="h-[434px] ml-5 mt-[75px]">
       <Swiper
         className="section1"
         modules={[Navigation]}
@@ -29,8 +28,8 @@ export default function ProductSlider() {
       >
         {products.map((products,) => (
           <SwiperSlide key={products.id}>
-            <div className="slide-card">
-              <img src={products} alt={products.name} />
+            <div className="w-[323px] h-full flex flex-col rounded-[50px]">
+              <img src={products} alt={products.name}  className='w-full h-full object-contain rounded-[50px]'/>
               <h3>{products.name}</h3>
               <p>{products.price}</p>
             </div>
