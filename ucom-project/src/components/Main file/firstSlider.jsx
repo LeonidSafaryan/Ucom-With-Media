@@ -3,7 +3,6 @@ import { Navigation, Pagination, Autoplay } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
-import './mySwiper.css';
 
 let images = [ 
   "https://www.ucom.am/storage/files/unity-eternia-2400x1000-arm-07.jpg-2720x_-quality(75)-webp(80)-o(jpg).webp?token=3a85f32a4e28ff3de3b78a1e1617bbf3",
