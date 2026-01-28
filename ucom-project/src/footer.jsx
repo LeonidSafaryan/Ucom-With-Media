@@ -76,7 +76,7 @@ function Footer() {
               <img src="https://www.ucom.am/images/google_play.svg" />
             </button>
             <button>
-                <img src="https://www.ucom.am/images/apple_store.svg" />
+              <img src="https://www.ucom.am/images/apple_store.svg" />
             </button>
           </div>
           <div className="text-[gray] flex justify-end text-[25px] gap-4 mt-[20px]">
@@ -88,7 +88,20 @@ function Footer() {
           </div>
         </div>
       </div>
-      <div></div>
+      <div className="bg-[#c6c9cf] h-[90px] flex justify-between items-center border-t-[gray] border-t border-solid;">
+        <div>
+          <div className="flex flex-row ml-[50px] gap-2">
+            <img src="https://www.ucom.am/images/short_logo.svg" className="flex" />
+            <p className="text-[gray] text-[10px]"> © Հեղինակային իրավունք Ucom ՓԲԸ 2026. Բոլոր իրավունքները պաշտպանված են</p>
+          </div>
+          <p className="ml-[50px] mt-[10px] text-[10px] flex flex-col">Հայերեն, ռուսերեն և անգլերեն լեզուներով ներկայացված կամ հրապարակված տեղեկատվության<br />
+            միջև որևէ անհամապատասխանության դեպքում խնդրում ենք առաջնորդվել հայերեն տարբերակով։</p>
+        </div>
+        <div className="flex gap-2 mr-[50px] items-center flex-cols">
+          <p>Developed by</p>
+          <img src="https://www.ucom.am/images/s1_logo.svg" className="w-[99px] h-[12px] mt-[10px]" />
+        </div>
+      </div>
     </>
   )
 }
