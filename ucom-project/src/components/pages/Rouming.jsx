@@ -1,9 +1,9 @@
-
+import Header from "../rFile/header.jsx";
 function Rouming() {
   return (
     <div className="w-full overflow-x-hidden">
-    
-   </div>
+      <Header />
+    </div>
   );
 }
 
