@@ -1,15 +1,16 @@
-import Header from './header.jsx'
-import Main from './components/main.jsx'
-import Footer from './footer.jsx'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./components/pages/Home.jsx";
+import Rouming from "./components/pages/Rouming.jsx";
 
 function App() {
   return (
-    <>
-      <Header/>
-      <Main/>
-      <Footer/>
-    </>
-  )
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/rouming" element={<Rouming />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
