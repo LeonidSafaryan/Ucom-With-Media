@@ -21,7 +21,6 @@ function Home() {
         <BaniHamar />
         <New />
       </div>
-
       <Footer />
     </div>
   );
