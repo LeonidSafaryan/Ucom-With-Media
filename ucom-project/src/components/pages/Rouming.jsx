@@ -2,6 +2,7 @@ import Header from "../rFile/header.jsx";
 import MainMas from "../rFile/mainMas.jsx";
 import Tips from "../rFile/tips.jsx";
 import UTravel from "../rFile/uTravel.jsx";
+import News from "../rFile/news.jsx"
 function Rouming() {
   return (
     <div className="w-full overflow-x-hidden">
@@ -9,6 +10,7 @@ function Rouming() {
       <MainMas />
       <Tips />
       <UTravel />
+      <News />
     </div>
   );
 }
