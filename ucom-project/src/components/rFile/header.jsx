@@ -15,10 +15,10 @@ function Header() {
                         <p>444 | 011 444 444</p>
                     </div>
 
-                    <div className="flex gap-2 items-center">
+                    <Link to="/Help" className="flex gap-2 items-center">
                         <i className="fa-solid fa-question text-gray-500 border-2 border-gray-400 rounded-full p-1"></i>
                         <p>Օգնություն</p>
-                    </div>
+                    </Link>
 
                     <p>
                         Մուտք <i className="fa-solid fa-chevron-down text-gray-500"></i>
