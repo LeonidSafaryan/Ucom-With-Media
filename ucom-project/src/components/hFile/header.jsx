@@ -5,10 +5,10 @@ function Header() {
     return (
         <header className="w-full border-b border-gray-300">
             <div className="flex justify-between items-center h-[75px] px-4 lg:px-[50px]">
-                <div className="flex items-center gap-5">
+                <Link className="flex items-center gap-5">
                     <p className="border-b-2 border-b-[rgb(21,193,21)]">Անհատներ</p>
                     <p className="hidden sm:block">Բիզնես</p>
-                </div>
+                </Link>
                 <div className="hidden lg:flex gap-6 items-center">
                     <div className="flex gap-2 items-center">
                         <i className="fa-solid fa-phone"></i>
