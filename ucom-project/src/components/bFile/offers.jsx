@@ -66,7 +66,7 @@ function Offers() {
 
     return (
         <div className="mt-12 lg:mt-[60px] px-4 sm:px-6 md:px-10 lg:px-[50px]">
-            <h1 className="text-2xl sm:text-3xl lg:text-[40px] font-semibold text-center lg:text-left">
+            <h1 className="text-white text-2xl sm:text-3xl lg:text-[40px] font-semibold text-center lg:text-left">
                 Լավագույն առաջարկ
             </h1>
 
