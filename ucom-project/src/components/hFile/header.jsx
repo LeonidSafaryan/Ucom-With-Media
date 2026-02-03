@@ -5,11 +5,7 @@ function Header() {
     return (
         <header className="w-full border-b border-gray-300">
             <div className="flex justify-between items-center h-[75px] px-4 lg:px-[50px]">
-<<<<<<< HEAD
-                <Link className="flex items-center gap-5">
-=======
                 <Link to="/buisness" className="flex items-center gap-5">
->>>>>>> biznes
                     <p className="border-b-2 border-b-[rgb(21,193,21)]">Անհատներ</p>
                     <p className="hidden sm:block">Բիզնես</p>
                 </Link>

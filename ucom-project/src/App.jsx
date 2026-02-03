@@ -3,7 +3,6 @@ import Home from "./components/pages/Home.jsx";
 import Rouming from "./components/pages/Rouming.jsx";
 import Help from "./components/pages/Help.jsx"
 import Buisness from "./components/pages/Buisness.jsx";
-import Buisness from "./components/pages/Buisness.jsx";
 
 function App() {
   return (
@@ -11,7 +10,8 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/rouming" element={<Rouming />} />
-        <Route path="/help" element={<Help />}></Route>
+        <Route path="/help" element={<Help />} />
+        <Route path="buisness" element={<Buisness />}/>
       </Routes>
     </BrowserRouter>
   );
